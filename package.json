@@ -1,0 +1,63 @@
+{
+  "name": "@local/dsh-screenshot",
+  "version": "0.2.2",
+  "private": true,
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "screenshot",
+    "capture",
+    "annotation"
+  ],
+  "description": "Capture a screen region inside DeepSeek Harness, optionally annotate it, and attach it straight to the current chat composer as an image draft. Includes a feature-switch settings page and composer popover.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tempest-01/dsh-screenshot.git"
+  },
+  "homepage": "https://github.com/tempest-01/dsh-screenshot#readme",
+  "bugs": {
+    "url": "https://github.com/tempest-01/dsh-screenshot/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:client": "node test/client-harness.mjs",
+    "test:display": "node test/real-display-test.mjs"
+  },
+  "files": [
+    "index.js",
+    "logic.js",
+    "client.js",
+    "capture.ps1",
+    "capture-worker.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

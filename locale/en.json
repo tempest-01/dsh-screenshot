@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screenshot",
+    "description": "Capture, annotate and attach screenshots inside DSH: click Screenshot at the left of the composer to grab a full-screen snapshot, drag to select, then move or resize the selection, nudge it with arrow keys, inspect pixels with the color magnifier, and annotate with pen, arrow, rectangle or mosaic. Press Enter, double-click or click Add to composer to insert the region as an image draft; nothing is sent automatically. This version is button-triggered only; the keyboard shortcut feature has been removed. The ▾ button next to the trigger and the Screenshot entry in the sidebar open the feature switches: master switch, annotation tools, magnifier, selection size, attach-on-release and debug logging, persisted in DSH storage. Screen capture is exposed only to loopback same-origin pages; the clipboard is never read and screenshots are never stored. Existing Ctrl+V image pasting keeps working."
+  }
+}
